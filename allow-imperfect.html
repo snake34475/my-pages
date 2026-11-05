@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>即使有人不喜欢我，我也不会因此否定自己</title>
+<style>
+  :root {
+    --bg: #14161c;
+    --bg-soft: #1b1e26;
+    --card: #20242f;
+    --card-hover: #262b38;
+    --line: #2e3342;
+    --text: #e8e6e1;
+    --text-dim: #a8a89f;
+    --text-faint: #7a7a72;
+    --amber: #e8a04c;
+    --amber-soft: rgba(232, 160, 76, 0.12);
+    --green: #7fb069;
+    --green-soft: rgba(127, 176, 105, 0.14);
+    --blue: #6f9fc8;
+    --blue-soft: rgba(111, 159, 200, 0.12);
+    --rose: #c97b7b;
+    --rose-soft: rgba(201, 123, 123, 0.12);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    line-height: 1.9;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px 100px; }
+
+  /* ============ 顶部 ============ */
+  header {
+    padding: 90px 0 60px;
+    text-align: center;
+    position: relative;
+  }
+  header .mark {
+    font-size: 15px;
+    letter-spacing: 6px;
+    color: var(--text-faint);
+    margin-bottom: 26px;
+  }
+  header h1 {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+  }
+  header h1 .hl { color: var(--amber); }
+  header .sub {
+    color: var(--text-dim);
+    font-size: 15px;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+  .divider {
+    width: 44px; height: 2px;
+    background: var(--amber);
+    margin: 34px auto 0;
+    border-radius: 2px;
+    opacity: .7;
+  }
+
+  /* ============ 信的引言 ============ */
+  .letter {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 34px 32px;
+    margin: 30px 0 0;
+    position: relative;
+  }
+  .letter::before {
+    content: "「";
+    position: absolute;
+    top: -18px; left: 26px;
+    font-size: 40px;
+    color: var(--amber);
+    font-family: "KaiTi", "STKaiti", serif;
+    opacity: .85;
+  }
+  .letter p { color: var(--text-dim); font-size: 15.5px; margin-bottom: 16px; }
+  .letter p:last-child { margin-bottom: 0; }
+  .letter strong { color: var(--text); font-weight: 600; }
+  .letter .key {
+    color: var(--amber);
+    font-weight: 600;
+  }
+
+  /* ============ 章节通用 ============ */
+  section { margin-top: 90px; }
+  .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 10px; }
+  .sec-no {
+    font-size: 13px;
+    color: var(--amber);
+    letter-spacing: 3px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .sec-title {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  .sec-desc { color: var(--text-faint); font-size: 14px; margin-bottom: 30px; }
+  .sec-desc em { font-style: normal; color: var(--text-dim); }
+
+  /* ============ 三句话 ============ */
+  .saying {
+    border-radius: 14px;
+    padding: 26px 28px;
+    margin-bottom: 18px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    transition: transform .25s ease, border-color .25s ease;
+  }
+  .saying:hover { transform: translateY(-2px); }
+  .saying .txt {
+    font-size: 18.5px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin-bottom: 8px;
+  }
+  .saying .when { font-size: 14px; color: var(--text-dim); }
+  .saying .when::before { content: "—— "; color: var(--text-faint); }
+  .s1 { border-left: 3px solid var(--amber); }
+  .s1 .txt { color: var(--amber); }
+  .s2 { border-left: 3px solid var(--green); }
+  .s2 .txt { color: var(--green); }
+  .s3 { border-left: 3px solid var(--blue); }
+  .s3 .txt { color: var(--blue); }
+
+  .highlight-box {
+    margin-top: 26px;
+    background: var(--amber-soft);
+    border: 1px solid rgba(232, 160, 76, .25);
+    border-radius: 12px;
+    padding: 20px 24px;
+    font-size: 15px;
+    color: var(--text);
+  }
+  .highlight-box .t { color: var(--amber); font-weight: 600; margin-bottom: 6px; }
+
+  /* ============ 四阶段 ============ */
+  .stages { position: relative; padding-left: 30px; }
+  .stages::before {
+    content: "";
+    position: absolute;
+    left: 8px; top: 8px; bottom: 8px;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--amber), var(--green), var(--blue), var(--rose));
+    opacity: .4;
+    border-radius: 2px;
+  }
+  .stage {
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 24px 26px;
+    margin-bottom: 20px;
+  }
+  .stage::before {
+    content: "";
+    position: absolute;
+    left: -28px; top: 30px;
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 3px solid var(--amber);
+  }
+  .stage.s2::before { border-color: var(--green); }
+  .stage.s3::before { border-color: var(--blue); }
+  .stage.s4::before { border-color: var(--rose); }
+  .stage-head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 4px; }
+  .stage-head .name { font-size: 17.5px; font-weight: 600; }
+  .stage-head .dur {
+    font-size: 12.5px;
+    color: var(--text-faint);
+    border: 1px solid var(--line);
+    padding: 2px 10px;
+    border-radius: 20px;
+  }
+  .stage .goal {
+    font-size: 14px;
+    color: var(--amber);
+    margin: 8px 0 12px;
+  }
+  .stage .goal::before { content: "目标 · "; color: var(--text-faint); }
+  .stage ul { list-style: none; }
+  .stage li {
+    font-size: 14.5px;
+    color: var(--text-dim);
+    padding: 4px 0 4px 20px;
+    position: relative;
+  }
+  .stage li::before {
+    content: "";
+    position: absolute;
+    left: 2px; top: 15px;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--text-faint);
+    opacity: .6;
+  }
+  .stage-note {
+    margin-top: 18px;
+    font-size: 14px;
+    color: var(--text-faint);
+    text-align: center;
+  }
+
+  /* ============ 每日练习 表格 ============ */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    border-radius: 14px;
+    overflow: hidden;
+    font-size: 14.5px;
+  }
+  thead th {
+    background: var(--bg-soft);
+    color: var(--text-faint);
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 2px;
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+  }
+  tbody td {
+    padding: 13px 18px;
+    border-bottom: 1px solid var(--line);
+    color: var(--text-dim);
+    vertical-align: top;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr { transition: background .2s; }
+  tbody tr:hover { background: var(--card-hover); }
+  td.old { color: var(--text-faint); }
+  td.old::before { content: "✕ "; color: var(--rose); opacity: .8; }
+  td.new { color: var(--text); }
+  td.new::before { content: "→ "; color: var(--green); font-weight: 600; }
+
+  .night-ask {
+    margin-top: 26px;
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 24px 28px;
+  }
+  .night-ask .t { font-weight: 600; margin-bottom: 12px; color: var(--text); }
+  .night-ask ol { padding-left: 22px; }
+  .night-ask li { color: var(--text-dim); font-size: 14.5px; padding: 3px 0; }
+  .night-ask .key-li { color: var(--amber); font-weight: 600; }
+
+  /* ============ 思维转换 ============ */
+  .shift {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .shift-case {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    background: var(--card);
+  }
+  .shift-case .scene {
+    padding: 14px 22px;
+    font-size: 13.5px;
+    color: var(--text-faint);
+    background: var(--bg-soft);
+    border-bottom: 1px solid var(--line);
+  }
+  .shift-case .row {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 14px;
+    padding: 16px 22px;
+    align-items: start;
+  }
+  .shift-case .row + .row { border-top: 1px dashed var(--line); }
+  .shift-case .tag {
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px;
+    margin-top: 4px;
+  }
+  .tag.bad { background: var(--rose-soft); color: var(--rose); }
+  .tag.good { background: var(--green-soft); color: var(--green); }
+  .shift-case .say { font-size: 15px; }
+  .shift-case .bad-say { color: var(--text-faint); text-decoration: line-through; text-decoration-color: rgba(201,123,123,.5); }
+  .shift-case .good-say { color: var(--text); }
+  .shift-case .good-say .hl { color: var(--green); font-weight: 600; }
+
+  .cbt-note {
+    margin-top: 24px;
+    background: var(--blue-soft);
+    border: 1px solid rgba(111,159,200,.25);
+    border-radius: 12px;
+    padding: 20px 24px;
+    font-size: 14.5px;
+    color: var(--text-dim);
+  }
+  .cbt-note .t { color: var(--blue); font-weight: 600; margin-bottom: 6px; }
+
+  /* ============ 七天练习 ============ */
+  .seven {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 32px 30px;
+  }
+  .seven .rule {
+    font-size: 14px;
+    color: var(--text-faint);
+    margin-bottom: 24px;
+  }
+  .progress-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  .progress-count {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--amber);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .progress-count small { font-size: 14px; color: var(--text-faint); font-weight: 400; }
+  .progress-track {
+    flex: 1;
+    height: 8px;
+    background: var(--card);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--amber), #f0c674);
+    border-radius: 8px;
+    transition: width .5s cubic-bezier(.22,1,.36,1);
+  }
+  .task {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 15px 14px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background .2s;
+    user-select: none;
+    border: 1px solid transparent;
+  }
+  .task:hover { background: var(--card); }
+  .task input { display: none; }
+  .task .box {
+    flex-shrink: 0;
+    width: 24px; height: 24px;
+    border: 2px solid var(--text-faint);
+    border-radius: 7px;
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all .2s;
+    color: transparent;
+    font-size: 14px;
+  }
+  .task.done .box {
+    background: var(--amber);
+    border-color: var(--amber);
+    color: #14161c;
+  }
+  .task .label { font-size: 15.5px; color: var(--text-dim); transition: color .2s; }
+  .task.done .label { color: var(--text-faint); text-decoration: line-through; text-decoration-color: rgba(232,160,76,.4); }
+  .seven-foot {
+    margin-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .seven-foot .tip { font-size: 13px; color: var(--text-faint); }
+  .reset-btn {
+    background: none;
+    border: 1px solid var(--line);
+    color: var(--text-faint);
+    font-size: 12.5px;
+    padding: 6px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all .2s;
+    font-family: inherit;
+  }
+  .reset-btn:hover { border-color: var(--text-faint); color: var(--text-dim); }
+  .all-done {
+    display: none;
+    margin-top: 20px;
+    background: var(--green-soft);
+    border: 1px solid rgba(127,176,105,.3);
+    border-radius: 12px;
+    padding: 18px 22px;
+    font-size: 15px;
+    color: var(--green);
+    text-align: center;
+  }
+  .all-done.show { display: block; animation: fadeIn .6s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px);} to { opacity: 1; transform: none;} }
+
+  /* ============ 结尾 ============ */
+  .ending {
+    margin-top: 100px;
+    text-align: center;
+    padding: 50px 10px 0;
+    border-top: 1px solid var(--line);
+  }
+  .ending .big {
+    font-family: "KaiTi", "STKaiti", "Noto Serif SC", serif;
+    font-size: 21px;
+    line-height: 2.1;
+    color: var(--text);
+    max-width: 560px;
+    margin: 0 auto 30px;
+  }
+  .ending .big .hl { color: var(--amber); }
+  .ending .last {
+    font-size: 15.5px;
+    color: var(--text-dim);
+    max-width: 480px;
+    margin: 0 auto 40px;
+  }
+  .ending .last .hl { color: var(--text); font-weight: 600; }
+  .ending .sign {
+    font-family: "KaiTi", "STKaiti", serif;
+    color: var(--text-faint);
+    font-size: 14px;
+    letter-spacing: 2px;
+  }
+  .ending .seal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px; height: 44px;
+    border: 2px solid var(--rose);
+    border-radius: 8px;
+    color: var(--rose);
+    font-size: 20px;
+    font-family: "KaiTi", "STKaiti", serif;
+    margin-bottom: 14px;
+    opacity: .85;
+  }
+
+  /* ============ 滚动显现 ============ */
+  .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.vis { opacity: 1; transform: none; }
+
+  @media (max-width: 560px) {
+    header h1 { font-size: 23px; }
+    .sec-title { font-size: 19px; }
+    .saying .txt { font-size: 16.5px; }
+    .letter { padding: 26px 22px; }
+    .seven { padding: 26px 18px; }
+    tbody td { padding: 11px 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="reveal">
+    <div class="mark">写 给 自 己</div>
+    <h1>即使有人不喜欢我，<br>我也<span class="hl">不会因此否定自己</span></h1>
+    <p class="sub">从「让所有人喜欢」到「被人不喜欢也没关系」——这是两条完全不同的成长路线。</p>
+    <div class="divider"></div>
+  </header>
+
+  <div class="letter reveal">
+    <p>小时候，你羡慕徐同学能自然地和长辈交流，羡慕他能得到父母认可。与此同时，你经历过比较、批评、打骂，甚至被拿竹竿吓唬。</p>
+    <p>我不能仅凭这些经历断定你现在的性格就是它们造成的，但我能理解一种可能：小时候，你逐渐学会了<strong>观察别人的脸色</strong>——担心自己表现不好，担心让别人失望。</p>
+    <p>所以你现在：遇到比自己优秀的人，会努力表现；被人指出错误，会觉得丢人；主动聊天没有得到热情回应，就不想再主动。</p>
+    <p>这不代表你天生懦弱，也不代表你没救了。它更像是一套<strong>用了很多年的自我保护方式</strong>。</p>
+    <p>而你现在要做的，不是突然变得外向，而是用很多次新的经历，慢慢告诉自己：<span class="key">我不完美，也可以出现；我不优秀，也可以参与；别人不喜欢我，我也可以好好生活。</span></p>
+  </div>
+
+  <!-- 一、三句话 -->
+  <section class="reveal">
+    <div class="sec-head">
+      <span class="sec-no">壹</span>
+      <span class="sec-title">三句平常可以记住的话</span>
+    </div>
+    <p class="sec-desc">人在紧张、羞耻、愤怒的时候，记不住复杂的东西。所以不背道理，只记三句。</p>
+
+    <div class="saying s1">
+      <div class="txt">我可以菜，但我不能因为菜就退出。</div>
+      <div class="when">遇到比你厉害的人、学习跟不上、健身退步时。</div>
+    </div>
+    <div class="saying s2">
+      <div class="txt">别人可以不喜欢我，但我不能因此讨厌自己。</div>
+      <div class="when">别人态度冷淡、没有认可你、没有热情回应时。</div>
+    </div>
+    <div class="saying s3">
+      <div class="txt">我不需要证明自己，才有资格参与。</div>
+      <div class="when">想加入群体、主动聊天、展示作品、请教别人时。</div>
+    </div>
+
+    <div class="highlight-box">
+      <div class="t">如果只能记住一句，记住第三句。</div>
+      你以前太容易把生活变成一场考试：先准备好，先变优秀，先证明自己，然后才允许自己进入环境。但你要反过来——<strong>先参与，再成长。</strong>
+    </div>
+  </section>
+
+  <!-- 二、四个阶段 -->
+  <section class="reveal">
+    <div class="sec-head">
+      <span class="sec-no">贰</span>
+      <span class="sec-title">不要试图一次改变性格</span>
+    </div>
+    <p class="sec-desc">不去参加大型聚会、不强迫社交、不要求变成社交达人。<em>把改变拆得很小</em>，按四个阶段来。</p>
+
+    <div class="stages">
+      <div class="stage reveal">
+        <div class="stage-head">
+          <span class="name">第 1 阶段 · 允许自己不完美</span>
+          <span class="dur">先练习 1～2 周</span>
+        </div>
+        <div class="goal">不再因为表现不好，就放弃整件事情。</div>
+        <ul>
+          <li>英语有一节没听懂，不放弃整门课，回头补那一节。</li>
+          <li>健身状态不好，也完成今天的基础训练。</li>
+          <li>工作遇到不会的问题，允许自己直接问。</li>
+          <li>游戏被人说菜，不送人头，屏蔽对方，认真打完。</li>
+        </ul>
+      </div>
+
+      <div class="stage s2 reveal">
+        <div class="stage-head">
+          <span class="name">第 2 阶段 · 练习表达自己的需求</span>
+          <span class="dur">接下来 2～3 周</span>
+        </div>
+        <div class="goal">习惯于表达，而不是一直猜别人怎么想。</div>
+        <ul>
+          <li>买东西时，主动问清楚价格和规则。</li>
+          <li>不满意服务时，礼貌提出问题。</li>
+          <li>和同事交流时，不懂就问，不假装听懂。</li>
+          <li>和妻子意见不同时，表达真实想法，而不是一味迁就。</li>
+        </ul>
+      </div>
+
+      <div class="stage s3 reveal">
+        <div class="stage-head">
+          <span class="name">第 3 阶段 · 进入比自己优秀的群体</span>
+          <span class="dur">接下来 3～4 周</span>
+        </div>
+        <div class="goal">接受自己不是群体里最优秀的人。</div>
+        <ul>
+          <li>找一个线下兴趣活动。</li>
+          <li>主动和一个水平比你高的人交流。</li>
+          <li>不刻意展示自己，也不刻意讨好。</li>
+          <li>对方反应普通，下次仍然可以自然打招呼。</li>
+        </ul>
+      </div>
+
+      <div class="stage s4 reveal">
+        <div class="stage-head">
+          <span class="name">第 4 阶段 · 处理冲突和维护权益</span>
+          <span class="dur">前面有一定基础后</span>
+        </div>
+        <div class="goal">不靠讨好维持关系，也不靠报复维护尊严。</div>
+        <ul>
+          <li>别人不合理地要求你时，敢于拒绝。</li>
+          <li>别人误解你时，解释自己的立场。</li>
+          <li>别人冒犯你时，明确表达不满。</li>
+          <li>遇到消费纠纷、车辆问题等，主动收集证据、沟通、争取合理权益。</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="stage-note">这些阶段不是考试，不必严格按日期完成。哪一步困难，就在那里多练习一阵。</p>
+  </section>
+
+  <!-- 三、每日小练习 -->
+  <section class="reveal">
+    <div class="sec-head">
+      <span class="sec-no">叁</span>
+      <span class="sec-title">每天只做一个很小的练习</span>
+    </div>
+    <p class="sec-desc">不要再制定宏大计划然后因未完成而自责。每天只需要做<em>一件</em>过去因为害怕别人评价而不愿做的事。</p>
+
+    <table>
+      <thead>
+        <tr><th>过去的反应</th><th>今天尝试的新反应</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="old">不懂，怕丢人</td><td class="new">主动问一个问题</td></tr>
+        <tr><td class="old">想打招呼，怕尴尬</td><td class="new">简单说声你好</td></tr>
+        <tr><td class="old">不满意，不敢说</td><td class="new">礼貌提出要求</td></tr>
+        <tr><td class="old">别人比我厉害，不敢加入</td><td class="new">先参与，不比较</td></tr>
+        <tr><td class="old">对方没热情，不再联系</td><td class="new">不急着判断，下次自然交流</td></tr>
+        <tr><td class="old">被批评，想逃避</td><td class="new">先听具体问题，再判断是否合理</td></tr>
+      </tbody>
+    </table>
+
+    <div class="night-ask">
+      <div class="t">🌙 每天晚上，花两分钟问自己：</div>
+      <ol>
+        <li>今天有没有因为害怕评价而逃避？</li>
+        <li>今天有没有做一件以前不敢做的事？</li>
+        <li class="key-li">即使表现不好，我有没有继续？</li>
+      </ol>
+    </div>
+
+    <div class="highlight-box">
+      <div class="t">第三个问题尤其重要。</div>
+      你要开始记录的不是自己有多优秀，而是自己有没有比过去<strong>更敢面对生活</strong>。
+    </div>
+  </section>
+
+  <!-- 四、思维转换 -->
+  <section class="reveal">
+    <div class="sec-head">
+      <span class="sec-no">肆</span>
+      <span class="sec-title">不要把一次失败当成结论</span>
+    </div>
+    <p class="sec-desc">同一件事，换一种说法，就给自己<em>留出继续尝试的空间</em>。</p>
+
+    <div class="shift">
+      <div class="shift-case">
+        <div class="scene">场景 · 主动认识一个人，对方没怎么回应</div>
+        <div class="row">
+          <div class="tag bad">旧</div>
+          <div class="say bad-say">他不喜欢我，我以后不找他了。</div>
+        </div>
+        <div class="row">
+          <div class="tag good">新</div>
+          <div class="say good-say">这次交流比较普通，<span class="hl">仅此而已</span>。我还不知道他是否喜欢和我交往。</div>
+        </div>
+      </div>
+
+      <div class="shift-case">
+        <div class="scene">场景 · 去滑板活动，只会一个动作</div>
+        <div class="row">
+          <div class="tag bad">旧</div>
+          <div class="say bad-say">我技术太差了，真丢人。</div>
+        </div>
+        <div class="row">
+          <div class="tag good">新</div>
+          <div class="say good-say">今天我只会一个动作，但<span class="hl">我今天来过了</span>。我可以继续练。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cbt-note">
+      <div class="t">一件重要的小事</div>
+      你小时候经历过打骂、恐惧和比较。如果这些经历至今仍让你对批评、权威人物或犯错有很强烈的恐惧，找一位擅长<strong>认知行为疗法（CBT）</strong>或自我价值议题的心理咨询师，是有效的辅助方式。<strong>这不是因为你"有问题"</strong>，而是有些长期形成的反应，单靠讲道理确实很难改变。
+    </div>
+  </section>
+
+  <!-- 五、七天练习 -->
+  <section class="reveal">
+    <div class="sec-head">
+      <span class="sec-no">伍</span>
+      <span class="sec-title">起步任务：七天练习</span>
+    </div>
+    <p class="sec-desc">接下来一周，<em>不要</em>同时改变社交、健身、英语、游戏。只做一件事：允许自己不够好。</p>
+
+    <div class="seven">
+      <p class="rule">每天找一个小场景，主动做一件自己不太擅长、但有必要做的事。<strong>不用每天完成一项，没完成也不补作业</strong>——不把它变成新的压力。勾选会自动保存在本机。</p>
+
+      <div class="progress-row">
+        <div class="progress-count"><span id="doneCount">0</span><small> / 7</small></div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <div id="taskList">
+        <label class="task"><input type="checkbox"><span class="box">✓</span><span class="label">遇到不懂的问题，主动问出来</span></label>
+        <label class="task"><input type="checkbox"><span class="box">✓</span><span class="label">表达一次自己的真实想法</span></label>
+        <label class="task"><input type="checkbox"><span class="box">✓</span><span class="label">不因为别人评价而放弃一件事</span></label>
+        <label class="task"><input type="checkbox"><span class="box">✓</span><span class="label">主动和一个普通熟人交流</span></label>
+        <label class="task"><input type="checkbox"><span class="box">✓</span><span class="label">允许自己在一件事情上表现得不熟练</span></label>
+        <label class="task"><input type="checkbox"><span class="box">✓</span><span class="label">遇到不合理的要求，礼貌地表达拒绝</span></label>
+        <label class="task"><input type="checkbox"><span class="box">✓</span><span class="label">回顾这周，写下一次自己没有逃避的经历</span></label>
+      </div>
+
+      <div class="all-done" id="allDone">七项都点亮了。但记住——这不是考试，做完了也不代表毕业，没做完也不代表失败。</div>
+
+      <div class="seven-foot">
+        <span class="tip">进度只保存在你自己的浏览器里（localStorage）。</span>
+        <button class="reset-btn" id="resetBtn">清空重来</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结尾 -->
+  <div class="ending reveal">
+    <div class="seal">砚</div>
+    <p class="big">
+      你曾经是那个为了避免被人看不起，<br>
+      宁愿在 14 号楼<span class="hl">一个人练一年</span>的男孩；<br>
+      但你也成为过那个每天组织滑板、<br>
+      教别人、主动约大家出来玩的<span class="hl">群主</span>。<br>
+      这两面，都是你。
+    </p>
+    <p class="last">
+      你不需要否定那个害羞、胆怯的自己，也不需要逼自己永远外向。
+      你只需要让那个敢于组织活动、敢于尝试、敢于面对困难的自己，<span class="hl">有更多机会出现</span>。
+    </p>
+    <p class="last" style="font-family: 'KaiTi','STKaiti',serif; font-size: 17px; color: var(--text);">
+      成长不是从今天开始不再害怕，<br>而是<span class="hl">害怕的时候，也不再总是选择逃走</span>。
+    </p>
+    <p class="sign">—— 砚 · 记于 2026 年 11 月 5 日</p>
+  </div>
+
+</div>
+
+<script>
+  // 滚动显现
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // 七天练习：localStorage 持久化
+  const KEY = 'seven-day-allow-imperfect';
+  const tasks = document.querySelectorAll('#taskList .task');
+  const countEl = document.getElementById('doneCount');
+  const fillEl = document.getElementById('progressFill');
+  const allDoneEl = document.getElementById('allDone');
+
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { state = {}; }
+
+  function render() {
+    let done = 0;
+    tasks.forEach((t, i) => {
+      const isDone = !!state[i];
+      t.classList.toggle('done', isDone);
+      t.querySelector('input').checked = isDone;
+      if (isDone) done++;
+    });
+    countEl.textContent = done;
+    fillEl.style.width = (done / tasks.length * 100) + '%';
+    allDoneEl.classList.toggle('show', done === tasks.length);
+  }
+
+  tasks.forEach((t, i) => {
+    t.addEventListener('click', e => {
+      e.preventDefault();
+      state[i] = !state[i];
+      localStorage.setItem(KEY, JSON.stringify(state));
+      render();
+    });
+  });
+
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    state = {};
+    localStorage.removeItem(KEY);
+    render();
+  });
+
+  render();
+</script>
+
+</body>
+</html>
