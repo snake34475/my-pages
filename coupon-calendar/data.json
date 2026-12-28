@@ -19,11 +19,6 @@
  ],
  "BRANDS": [
   {
-   "id": "tatao",
-   "name": "茶百道",
-   "cat": "coffee"
-  },
-  {
    "id": "manner",
    "name": "MANNER COFFEE",
    "cat": "coffee",
@@ -64,11 +59,6 @@
    "cat": "fastfood"
   },
   {
-   "id": "domino",
-   "name": "达美乐",
-   "cat": "fastfood"
-  },
-  {
    "id": "tastien",
    "name": "塔斯汀",
    "cat": "fastfood"
@@ -89,11 +79,6 @@
    "cat": "fastfood"
   },
   {
-   "id": "bawang",
-   "name": "霸王茶姬/1点点",
-   "cat": "tea"
-  },
-  {
    "id": "heytea",
    "name": "喜茶",
    "cat": "tea"
@@ -101,11 +86,6 @@
   {
    "id": "mixue",
    "name": "蜜雪冰城",
-   "cat": "tea"
-  },
-  {
-   "id": "shuyi",
-   "name": "书亦烧仙草",
    "cat": "tea"
   },
   {
@@ -154,16 +134,6 @@
  ],
  "WEEKLY": [
   {
-   "brand": "tatao",
-   "dow": [
-    1
-   ],
-   "desc": "周一会员日：美式 1.9 元、瑰夏美式 3.9 元（小程序下单）",
-   "warn": "⚠ 限时活动，约 2700 家门店有咖啡机；12月未见官方原文，下单前先看小程序门店",
-   "source": "https://news.qq.com/rain/a/20261102A0C11100",
-   "checkedAt": "2026-12-28"
-  },
-  {
    "brand": "mcd",
    "dow": [
     1
@@ -172,15 +142,6 @@
    "source": "http://www.mcdonalds.com.cn/news/20261214-Burger-2pcs/",
    "checkedAt": "2026-12-28",
    "warn": "⚠ 非周一专属；超牛1+1活动期至 2026-12-31，以 App 为准"
-  },
-  {
-   "brand": "bawang",
-   "dow": [
-    1
-   ],
-   "desc": "1点点：周一会员日免费领 3 元 DIY 专属券（周六0点至周一23:59领取）",
-   "source": "https://feng.ifeng.com/c/8y5x4gOXop4",
-   "checkedAt": "2026-12-28"
   },
   {
    "brand": "heytea",
@@ -192,42 +153,12 @@
    "checkedAt": "2026-12-28"
   },
   {
-   "brand": "domino",
-   "dow": [
-    2,
-    3
-   ],
-   "desc": "比萨 7 折（周二、周三，营业时间全天）",
-   "warn": "⚠ 指定城市活动，限指定饼底；原周四7折活动期已结束，以官网/小程序为准",
-   "source": "https://www.wankr.com.cn/soft/isomod29070.html",
-   "checkedAt": "2026-12-28"
-  },
-  {
    "brand": "tastien",
    "dow": [
     2
    ],
    "desc": "周二会员日：指定堡 +1 元享双份（两个鸡腿堡 13 元起）",
    "source": "https://post.smzdm.com/p/az86n39n/",
-   "checkedAt": "2026-12-28"
-  },
-  {
-   "brand": "pizzahut",
-   "dow": [
-    2
-   ],
-   "desc": "周二会员日：凭券享美味，1 元美食领券随心加",
-   "source": "https://www.nsnvrxh.cn/app/96nikqgleqqcbdarkdcaq38",
-   "checkedAt": "2026-12-28"
-  },
-  {
-   "brand": "shuyi",
-   "dow": [
-    2
-   ],
-   "desc": "周二会员日：11点小程序输口令「书亦周二会员日」抽免单",
-   "warn": "✅ 限四川等地区，成都适用；名额有限",
-   "source": "https://m.weibo.cn/status/5366177649657122",
    "checkedAt": "2026-12-28"
   },
   {
@@ -301,16 +232,6 @@
    "source": "https://apps.apple.com/mo/app/%E8%82%AF%E5%BE%B7%E5%9F%BAkfc-%E5%AE%98%E6%96%B9%E7%89%88/id587238847",
    "checkedAt": "2026-12-28",
    "warn": "⚠ 原28元8个帕尼尼未见近期证据，以 App 当周页面为准"
-  },
-  {
-   "brand": "bawang",
-   "dow": [
-    3
-   ],
-   "desc": "霸王茶姬：周三会员日堂食 85 折 + 外卖免配送",
-   "warn": "⚠ 以小程序当期活动为准",
-   "source": "https://weibo.com/2/detail/5373114173358639",
-   "checkedAt": "2026-12-28"
   }
  ],
  "MONTHLY": [
