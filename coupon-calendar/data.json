@@ -24,11 +24,6 @@
    "cat": "coffee"
   },
   {
-   "id": "sbux",
-   "name": "星巴克",
-   "cat": "coffee"
-  },
-  {
    "id": "manner",
    "name": "MANNER COFFEE",
    "cat": "coffee",
@@ -45,12 +40,6 @@
    "name": "库迪咖啡",
    "cat": "coffee",
    "short": "库"
-  },
-  {
-   "id": "tims",
-   "name": "Tims 天好咖啡",
-   "cat": "coffee",
-   "short": "T"
   },
   {
    "id": "luckycup",
@@ -95,16 +84,6 @@
    "cat": "fastfood"
   },
   {
-   "id": "zhengxin",
-   "name": "正新鸡排",
-   "cat": "fastfood"
-  },
-  {
-   "id": "wallace",
-   "name": "华莱士",
-   "cat": "fastfood"
-  },
-  {
    "id": "dicos",
    "name": "德克士",
    "cat": "fastfood"
@@ -135,20 +114,10 @@
    "cat": "tea"
   },
   {
-   "id": "guming",
-   "name": "古茗",
-   "cat": "tea"
-  },
-  {
    "id": "coco",
    "name": "CoCo 都可",
    "cat": "tea",
    "short": "Co"
-  },
-  {
-   "id": "hotmaxx",
-   "name": "好特卖 HotMaxx",
-   "cat": "snack"
   },
   {
    "id": "luming",
@@ -169,6 +138,18 @@
    "id": "hxl",
    "name": "好想来",
    "cat": "snack"
+  },
+  {
+   "id": "hema",
+   "name": "盒马",
+   "cat": "snack",
+   "short": "盒"
+  },
+  {
+   "id": "walmart",
+   "name": "沃尔玛",
+   "cat": "snack",
+   "short": "沃"
   }
  ],
  "WEEKLY": [
@@ -178,113 +159,76 @@
     1
    ],
    "desc": "周一会员日：美式 1.9 元、瑰夏美式 3.9 元（小程序下单）",
-   "warn": "⚠ 限时活动，约 2700 家门店有咖啡机，下单前先看门店",
-   "source": "https://m.weibo.cn/p/1076036502206666",
-   "checkedAt": "2026-10-08"
-  },
-  {
-   "brand": "tims",
-   "dow": [
-    1
-   ],
-   "desc": "周一领券：指定超大杯第二杯半价",
-   "warn": "⚠ 官方 2026 年 6 月公布的每周一活动；当期券是否仍发放、成都门店是否适用，以小程序券面为准",
-   "source": "https://www.weibo.com/p/1006066969784101/home?mod=TAB",
-   "checkedAt": "2026-10-08"
+   "warn": "⚠ 限时活动，约 2700 家门店有咖啡机；12月未见官方原文，下单前先看小程序门店",
+   "source": "https://news.qq.com/rain/a/20261102A0C11100",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "mcd",
    "dow": [
     1
    ],
-   "desc": "会员日：App 领券，随心配 1+1 等特价",
-   "source": "https://m.weibo.cn/p/1076031947211342",
-   "checkedAt": "2026-10-08"
+   "desc": "随心配 1+1 日常 13.9 元起；12月另有「超牛1+1」指定日领券",
+   "source": "http://www.mcdonalds.com.cn/news/20261214-Burger-2pcs/",
+   "checkedAt": "2026-12-28",
+   "warn": "⚠ 非周一专属；超牛1+1活动期至 2026-12-31，以 App 为准"
   },
   {
    "brand": "bawang",
    "dow": [
     1
    ],
-   "desc": "霸王茶姬 / 1点点：免费升大杯",
-   "source": "https://m.weibo.cn/p/1076035652018762",
-   "checkedAt": "2026-10-08"
+   "desc": "1点点：周一会员日免费领 3 元 DIY 专属券（周六0点至周一23:59领取）",
+   "source": "https://feng.ifeng.com/c/8y5x4gOXop4",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "heytea",
    "dow": [
     1
    ],
-   "desc": "喜茶：下单免配送费",
-   "source": "https://m.weibo.cn/p/1076032804387887",
-   "checkedAt": "2026-10-08"
+   "desc": "喜茶：周一小程序下单免配送费",
+   "source": "https://www.sina.cn/gc/article/nkcxsrv3892049.html",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "domino",
    "dow": [
     2,
-    3,
-    4
+    3
    ],
-   "desc": "比萨 7 折（接二连三四，营业时间全天）",
-   "warn": "⚠ 指定城市活动，限酥香烤盘/经典手拍/轻巧薄脆三种饼底",
-   "source": "https://www.dominos.com.cn",
-   "checkedAt": "2026-10-08"
+   "desc": "比萨 7 折（周二、周三，营业时间全天）",
+   "warn": "⚠ 指定城市活动，限指定饼底；原周四7折活动期已结束，以官网/小程序为准",
+   "source": "https://www.wankr.com.cn/soft/isomod29070.html",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "tastien",
    "dow": [
     2
    ],
-   "desc": "会员日：小程序领券（买一送一等）",
-   "source": "https://m.weibo.cn/p/1076037030431345",
-   "checkedAt": "2026-10-08"
+   "desc": "周二会员日：指定堡 +1 元享双份（两个鸡腿堡 13 元起）",
+   "source": "https://post.smzdm.com/p/az86n39n/",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "pizzahut",
    "dow": [
     2
    ],
-   "desc": "会员日",
-   "source": "https://m.weibo.cn/p/1076031898229275",
-   "checkedAt": "2026-10-08"
+   "desc": "周二会员日：凭券享美味，1 元美食领券随心加",
+   "source": "https://www.nsnvrxh.cn/app/96nikqgleqqcbdarkdcaq38",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "shuyi",
    "dow": [
     2
    ],
-   "desc": "周二会员日：小程序输口令抽免单",
-   "warn": "✅ 限四川等地区，成都适用",
-   "source": "https://m.weibo.cn/p/1076036444542300",
-   "checkedAt": "2026-10-08"
-  },
-  {
-   "brand": "luming",
-   "dow": [
-    2
-   ],
-   "desc": "会员积分翻倍日",
-   "source": "https://www.cdlsym.com",
-   "checkedAt": "2026-10-08"
-  },
-  {
-   "brand": "zhengxin",
-   "dow": [
-    2
-   ],
-   "desc": "鸡排 15 元 2 个",
-   "source": "https://zhengxinfood.com",
-   "checkedAt": "2026-10-08"
-  },
-  {
-   "brand": "hotmaxx",
-   "dow": [
-    3
-   ],
-   "desc": "每周三会员日：特价基础上折上折 / 随机立减",
-   "source": "https://www.hotmaxx.cn",
-   "checkedAt": "2026-10-08"
+   "desc": "周二会员日：11点小程序输口令「书亦周二会员日」抽免单",
+   "warn": "✅ 限四川等地区，成都适用；名额有限",
+   "source": "https://m.weibo.cn/status/5366177649657122",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "pizzahut",
@@ -292,45 +236,39 @@
     3
    ],
    "desc": "尖叫星期三（买一送一等）",
-   "source": "https://m.weibo.cn/p/1076031898229275",
-   "checkedAt": "2026-10-08"
+   "source": "https://drivethruindex.com/restaurants/cn/ha/周口/pizza-hut-HAA002",
+   "checkedAt": "2026-12-28",
+   "warn": "⚠ 品项价格以 App 当周页面为准"
   },
   {
    "brand": "mixue",
    "dow": [
     3
    ],
-   "desc": "满 12 减 2",
-   "source": "https://m.weibo.cn/p/1076031704709632",
-   "checkedAt": "2026-10-08"
+   "desc": "周三会员日：买两杯减 2 元",
+   "source": "https://www.threads.com/@uu_kki4/post/DgtgVFqEgri",
+   "checkedAt": "2026-12-28",
+   "warn": "⚠ 以小程序当期活动为准"
   },
   {
    "brand": "bk",
    "dow": [
     3
    ],
-   "desc": "国王日 9.9 元套餐",
-   "source": "https://weibo.com/burgerkingchina",
-   "checkedAt": "2026-10-08"
-  },
-  {
-   "brand": "sbux",
-   "dow": [
-    3
-   ],
-   "desc": "会员日：外卖免配送费",
-   "source": "https://m.weibo.cn/p/1076031741514817",
-   "checkedAt": "2026-10-08"
+   "desc": "周三国王日（品项轮换，如 24.9 元三连、9.9 元 1+1）",
+   "source": "https://weibo.com/2/detail/5376660418855737",
+   "checkedAt": "2026-12-28",
+   "warn": "⚠ 当周品项以官方微博/App 为准"
   },
   {
    "brand": "coco",
    "dow": [
     3
    ],
-   "desc": "周三 Co 粉日：到店买饮品可领指定零食礼包",
-   "warn": "⚠ 需在小程序领券并满足指定消费金额；礼品和门店参与情况以活动页为准",
-   "source": "https://weibo.com/2/detail/5343713326268856",
-   "checkedAt": "2026-10-08"
+   "desc": "周三 Co 粉日：到店买饮品送 CoCo 四选一零食",
+   "warn": "⚠ 零食大礼包为转发抽奖，非到店直接领取；以活动页为准",
+   "source": "https://weibo.com/2/detail/5376690617322268",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "kfc",
@@ -339,35 +277,8 @@
    ],
    "desc": "🔥 疯狂星期四：19.9 元 15 块热辣香骨鸡等",
    "warn": "部分爆款限量供应",
-   "source": "https://m.weibo.cn/p/1076031687422352",
-   "checkedAt": "2026-10-08"
-  },
-  {
-   "brand": "bk",
-   "dow": [
-    4
-   ],
-   "desc": "活动期免费薯条",
-   "source": "https://weibo.com/burgerkingchina",
-   "checkedAt": "2026-10-08"
-  },
-  {
-   "brand": "wallace",
-   "dow": [
-    5
-   ],
-   "desc": "会员日：买一送一",
-   "source": "https://m.weibo.cn/p/1076032245419832",
-   "checkedAt": "2026-10-08"
-  },
-  {
-   "brand": "tastien",
-   "dow": [
-    5
-   ],
-   "desc": "6 元翅根桶（用券）",
-   "source": "https://m.weibo.cn/p/1076037030431345",
-   "checkedAt": "2026-10-08"
+   "source": "http://drivethruindex.com/restaurants/cn/fj/%E7%A6%8F%E5%B7%9E/kfc-FZ1063",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "tastien",
@@ -376,9 +287,9 @@
     0
    ],
    "desc": "周末五折券：美团搜「五折外卖」满 40-20 / 60-30 / 80-40 / 100-50",
-   "warn": "⚠ 部分门店不参与",
-   "source": "https://m.weibo.cn/p/1076037030431345",
-   "checkedAt": "2026-10-08"
+   "warn": "⚠ 部分门店不参与，下单前在美团 App 确认塔斯汀适用门店",
+   "source": "https://www.sina.cn/gc/article/nkczzwt3100393.html",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "kfc",
@@ -386,76 +297,80 @@
     6,
     0
    ],
-   "desc": "周末 8 拼 5 折 / 28 元 8 个帕尼尼",
-   "source": "https://m.weibo.cn/p/1076031687422352",
-   "checkedAt": "2026-10-08"
+   "desc": "周末疯狂拼（到店 8 件 49.9 元、4 件 29.9 元等，品项轮换）",
+   "source": "https://apps.apple.com/mo/app/%E8%82%AF%E5%BE%B7%E5%9F%BAkfc-%E5%AE%98%E6%96%B9%E7%89%88/id587238847",
+   "checkedAt": "2026-12-28",
+   "warn": "⚠ 原28元8个帕尼尼未见近期证据，以 App 当周页面为准"
+  },
+  {
+   "brand": "bawang",
+   "dow": [
+    3
+   ],
+   "desc": "霸王茶姬：周三会员日堂食 85 折 + 外卖免配送",
+   "warn": "⚠ 以小程序当期活动为准",
+   "source": "https://weibo.com/2/detail/5373114173358639",
+   "checkedAt": "2026-12-28"
   }
  ],
  "MONTHLY": [
   {
-   "brand": "hotmaxx",
-   "date": 5,
-   "desc": "会员等级变更日，卡包自动派本月礼券",
-   "source": "https://www.hotmaxx.cn",
-   "checkedAt": "2026-10-08"
-  },
-  {
    "brand": "luming",
    "date": 6,
-   "desc": "全场正价 8.8 折（特价/日化/粮油除外）",
-   "source": "https://www.cdlsym.com",
-   "checkedAt": "2026-10-08"
+   "desc": "会员日 8.8 折（会员专享价/加购价及特价商品除外）",
+   "source": "https://k.sina.com.cn/article_5426766895_14375e42f001031idb.html",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "snackhb",
    "date": 7,
-   "desc": "全场 8.8 折（特价商品除外）",
-   "source": "https://m.weibo.cn/p/1076037437888014",
-   "checkedAt": "2026-10-08"
+   "desc": "会员日 8.8 折（正价商品参与，特价/会员价/香烟除外）",
+   "source": "http://t.cj.sina.com.cn/articles/view/3244012052/c15bb21400101nrww",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "zym",
    "date": 8,
-   "desc": "全场 8.8 折",
-   "warn": "⚠ 成都部分门店会员日设在 18 号，以门店为准",
-   "source": "https://m.weibo.cn/p/1076037801453468",
-   "checkedAt": "2026-10-08"
+   "desc": "会员日全店 8.8 折（特价商品不参与折上折）",
+   "warn": "⚠ 成都部分门店会员日设在 18 号的说法本次未核实，以门店为准",
+   "source": "https://caifuhao.eastmoney.com/news/20261127162316541071320",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "hxl",
    "date": 8,
-   "desc": "全场 8.8 折",
-   "source": "https://m.weibo.cn/p/1076037862927449",
-   "checkedAt": "2026-10-08"
+   "desc": "会员日 8.8 折（会员价及特价商品除外）",
+   "source": "http://economy.enorth.com.cn/system/2026/12/21/060119655.shtml",
+   "checkedAt": "2026-12-28"
+  },
+  {
+   "brand": "dicos",
+   "date": 8,
+   "desc": "逢8日 1 元购（每月 8/18/28 日，王牌产品 1 元购）",
+   "source": "https://apps.apple.com/cn/app/%E5%BE%B7%E5%85%8B%E5%A3%AB%E5%AE%98%E6%96%B9%E7%89%88/id1618174431",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "yihetang",
-   "date": 8,
-   "desc": "会员日半价 / 买 1 送 1",
-   "source": "https://m.weibo.cn/p/1076032902131450",
-   "checkedAt": "2026-10-08"
-  },
-  {
-   "brand": "zym",
    "date": 18,
-   "desc": "会员日 8.8 折",
-   "warn": "⚠ 仅部分成都门店",
-   "source": "https://m.weibo.cn/p/1076037801453468",
-   "checkedAt": "2026-10-08"
+   "desc": "超级会员日：爆款买一送一",
+   "source": "https://sina.cn/news/detail/5377448248082922.html",
+   "checkedAt": "2026-12-28",
+   "warn": "⚠ 以当月官方活动为准"
   },
   {
    "brand": "dicos",
    "date": 18,
-   "desc": "会员日买 1 送 1",
-   "source": "https://m.weibo.cn/p/1076032245171881",
-   "checkedAt": "2026-10-08"
+   "desc": "逢8日 1 元购（每月 8/18/28 日，王牌产品 1 元购）",
+   "source": "https://apps.apple.com/cn/app/%E5%BE%B7%E5%85%8B%E5%A3%AB%E5%AE%98%E6%96%B9%E7%89%88/id1618174431",
+   "checkedAt": "2026-12-28"
   },
   {
-   "brand": "guming",
-   "date": 20,
-   "desc": "会员日券包 / 折扣（蹲小程序）",
-   "source": "https://weibo.com/gumingnc",
-   "checkedAt": "2026-10-08"
+   "brand": "dicos",
+   "date": 28,
+   "desc": "逢8日 1 元购（每月 8/18/28 日，王牌产品 1 元购）",
+   "source": "https://apps.apple.com/cn/app/%E5%BE%B7%E5%85%8B%E5%A3%AB%E5%AE%98%E6%96%B9%E7%89%88/id1618174431",
+   "checkedAt": "2026-12-28"
   }
  ],
  "FLEXIBLE": [
@@ -464,15 +379,15 @@
    "tag": "每天",
    "desc": "自带可重复使用的杯子到店购买咖啡，立减 5 元",
    "warn": "以门店实际规则为准",
-   "source": "https://www.wearemanner.com/",
-   "checkedAt": "2026-10-08"
+   "source": "https://finance.sina.cn/2026-11-03/detail-inixmxcz8680442.d.html",
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "luckin",
    "tag": "App 福利",
    "desc": "App 福利中心每周有券；具体金额、适用饮品和领取时间以账户展示为准",
    "source": "https://apps.apple.com/cn/app/%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1/id1296749505",
-   "checkedAt": "2026-10-08"
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "cotti",
@@ -480,7 +395,7 @@
    "desc": "下载 App 可领取 2 张 8.8 元任饮券；新客首单礼包以账户展示为准",
    "warn": "新客/下载福利，不能按每周重复领取",
    "source": "https://apps.apple.com/cn/app/%E5%BA%93%E8%BF%AA%E5%92%96%E5%95%A1/id1661236690",
-   "checkedAt": "2026-10-08"
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "luckycup",
@@ -488,15 +403,47 @@
    "desc": "App 每日幸运券可领取优惠券或折扣券，新客还有首杯立减券",
    "warn": "金额和适用门店以当天券面为准",
    "source": "https://apps.apple.com/cn/app/%E5%B9%B8%E8%BF%90%E5%92%96%E5%95%A1/id6474704511",
-   "checkedAt": "2026-10-08"
+   "checkedAt": "2026-12-28"
   },
   {
    "brand": "nowwa",
    "tag": "关注活动",
-   "desc": "官网会发布阶段性送券活动；目前未核实到可持续领取的固定优惠",
-   "warn": "历史活动不可按月历日期重复使用",
-   "source": "https://www.nowwacafe.com/",
-   "checkedAt": "2026-10-08"
+   "desc": "无已核实固定优惠；阶段性送券活动 + 部分饮品 3.9 元常态低价",
+   "warn": "⚠ 历史活动不可按月历日期重复使用，以小程序为准",
+   "source": "https://www.canyandata.com/brand/nowwa.html",
+   "checkedAt": "2026-12-28"
+  },
+  {
+   "brand": "hema",
+   "tag": "X会员",
+   "desc": "X 黄金会员周一至周四自选一天为会员日，享 8.8 折",
+   "warn": "⚠ 非固定周二/周三8折；可选日期与商品范围以盒马 App 权益页为准",
+   "source": "https://k.sina.com.cn/article_7879923679_1d5ae17df06801rgwn.html",
+   "checkedAt": "2026-12-28"
+  },
+  {
+   "brand": "hema",
+   "tag": "晚间折扣",
+   "desc": "约 19 点起生鲜贴标折扣，20 点后力度更大",
+   "warn": "⚠ 非官方统一规则，品类/折扣/时间以门店当日库存为准",
+   "source": "https://www.sina.cn/gc/article/nkeweav7745070.html",
+   "checkedAt": "2026-12-28"
+  },
+  {
+   "brand": "walmart",
+   "tag": "晚间折扣",
+   "desc": "晚间生鲜/熟食贴标折扣（约 20 点后）",
+   "warn": "⚠ 时间与折扣各店不一，成都门店未核实，以门店为准",
+   "source": "https://k.sina.com.cn/article_7879923678_1d5ae17de06802jgos.html",
+   "checkedAt": "2026-12-28"
+  },
+  {
+   "brand": "walmart",
+   "tag": "不定期促销",
+   "desc": "天天平价（EDLP）；周末/年货节为门店不定期促销",
+   "warn": "⚠ 非固定日历规则，以门店海报/App 为准",
+   "source": "http://www.oriexpress.cn/caishang/138811.html",
+   "checkedAt": "2026-12-28"
   }
  ],
  "META": {
